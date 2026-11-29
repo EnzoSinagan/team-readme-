@@ -7,7 +7,7 @@ The Computer Science 3 curriculum focuses on Object-Oriented Programing, and the
 
 ## Members 
 | Name | Role | Github Username|
-| :--- | :---: | ---: |
+| --- | --- | --- |
 | Enzo Sinagan | Student A | @[EnzoSinagan](https://github.com) |
 | Eliza Solis | Student B | @[ektsolis30-pixel](https://github.com) |
 
