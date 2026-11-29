@@ -1,7 +1,7 @@
 # Team Migathryn
 
 ## About
-This repository is for our branching and merge conflict activity. The Computer Science 3 focuses on Object-Oriented Programing, and the programmers are from Grade 9 Cesium oof PSHS - SRC in KC, while being supervised by Mr. Kyle Enorio, a Special Science Teacher.
+This repository is for our branching and merge conflict activity. The Computer Science 3 curriculum focuses on Object-Oriented Programing, and the programmers are from Grade 9 Cesium oof PSHS - SRC in KC, while being supervised by Mr. Kyle Enorio, a Special Science Teacher.
 
 ## Members 
 | Name | Role | Github Username|
