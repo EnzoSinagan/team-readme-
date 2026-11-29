@@ -1,7 +1,7 @@
 # Team Migathryn
 
 ## About
-This repository is for our branching and merge conflict activity. This is project is in fulfillment of the Computer Science 3 requirements under the Enhanced Grade 9 Curriculum. 
+This repository is for our branching and merge conflict activity. This is project is in partial fulfillment of the Computer Science 3 requirements under the Enhanced Grade 9 Curriculum. 
 
 ## Members 
 | Name | Role | Github Username|
